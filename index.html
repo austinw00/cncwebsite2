@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poppers Inc. | Premium Custom Polywood Furniture</title>
+    <meta name="description" content="Handcrafted, customizable polywood outdoor furniture with CNC engraving. Based in Ottawa, Ohio. DIY kits available.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="8" width="32" height="4" rx="1" fill="currentColor"/>
+                    <rect x="8" y="14" width="24" height="3" rx="1" fill="currentColor" opacity="0.7"/>
+                    <rect x="6" y="19" width="28" height="3" rx="1" fill="currentColor" opacity="0.85"/>
+                    <rect x="4" y="24" width="32" height="4" rx="1" fill="currentColor"/>
+                    <rect x="8" y="30" width="4" height="6" rx="1" fill="currentColor"/>
+                    <rect x="28" y="30" width="4" height="6" rx="1" fill="currentColor"/>
+                </svg>
+                <span>Poppers Inc.</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#customizer" class="nav-link">3D Customizer</a>
+                <a href="#diy" class="nav-link">DIY Kits</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge">Handcrafted in Ottawa, Ohio</span>
+            <h1 class="hero-title">Premium Polywood<br>Outdoor Furniture</h1>
+            <p class="hero-subtitle">Custom CNC-engraved furniture built to last a lifetime. Personalize every piece with your unique designs, logos, or messages.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Collection</a>
+                <a href="#customizer" class="btn btn-secondary">
+                    <i class="fas fa-cube"></i>
+                    Start Customizing
+                </a>
+            </div>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Weather Resistant</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-leaf"></i>
+                    <span>Eco-Friendly</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-truck"></i>
+                    <span>Free Local Delivery</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#products">
+                <span>Scroll to explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>CNC Precision</h3>
+                    <p>State-of-the-art CNC technology ensures every engraving is perfect down to the smallest detail.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Sustainable Materials</h3>
+                    <p>Our polywood is made from recycled materials, reducing waste while creating beautiful furniture.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Fully Customizable</h3>
+                    <p>Choose colors, sizes, and add personalized engravings to make each piece uniquely yours.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>DIY Kits Available</h3>
+                    <p>Love building? Get our pre-cut kits with all hardware included for a rewarding DIY experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Collection</span>
+                <h2 class="section-title">Premium Outdoor Furniture</h2>
+                <p class="section-subtitle">Each piece is crafted with precision and care, designed to withstand the elements while maintaining its beauty for years to come.</p>
+            </div>
+            
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="chairs">Chairs</button>
+                <button class="filter-btn" data-filter="tables">Tables</button>
+                <button class="filter-btn" data-filter="benches">Benches</button>
+                <button class="filter-btn" data-filter="sets">Sets</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically inserted -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Customizer Section -->
+    <section class="customizer" id="customizer">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Design Your Own</span>
+                <h2 class="section-title">3D Furniture Customizer</h2>
+                <p class="section-subtitle">Use our interactive 3D tool to visualize your custom furniture with personalized engravings before you order.</p>
+            </div>
+
+            <div class="customizer-wrapper">
+                <div class="customizer-viewport" id="customizer-viewport">
+                    <canvas id="customizer-canvas"></canvas>
+                    <div class="viewport-controls">
+                        <button class="viewport-btn" id="rotate-left" title="Rotate Left">
+                            <i class="fas fa-undo"></i>
+                        </button>
+                        <button class="viewport-btn" id="rotate-right" title="Rotate Right">
+                            <i class="fas fa-redo"></i>
+                        </button>
+                        <button class="viewport-btn" id="zoom-in" title="Zoom In">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                        <button class="viewport-btn" id="zoom-out" title="Zoom Out">
+                            <i class="fas fa-search-minus"></i>
+                        </button>
+                        <button class="viewport-btn" id="reset-view" title="Reset View">
+                            <i class="fas fa-sync"></i>
+                        </button>
+                    </div>
+                    <div class="viewport-info">
+                        <i class="fas fa-hand-pointer"></i>
+                        <span>Click and drag to rotate • Scroll to zoom</span>
+                    </div>
+                </div>
+
+                <div class="customizer-panel">
+                    <div class="panel-section">
+                        <h4 class="panel-title">
+                            <i class="fas fa-file-import"></i>
+                            Import CAD Model
+                        </h4>
+                        <div class="cad-import">
+                            <div class="upload-area" id="cad-upload-area">
+                                <i class="fas fa-cube"></i>
+                                <span>Drop STL or OBJ file here</span>
+                                <input type="file" id="cad-upload" accept=".stl,.obj" hidden>
+                            </div>
+                            <p class="upload-hint">Supports STL & OBJ from Fusion 360, SolidWorks, SketchUp, etc.</p>
+                        </div>
+                    </div>
+
+                    <div class="panel-section">
+                        <h4 class="panel-title">
+                            <i class="fas fa-file-export"></i>
+                            Export for CNC
+                        </h4>
+                        <div class="export-buttons">
+                            <button class="export-btn" id="export-stl">
+                                <i class="fas fa-cube"></i>
+                                <span>Export STL</span>
+                            </button>
+                            <button class="export-btn" id="export-dxf">
+                                <i class="fas fa-vector-square"></i>
+                                <span>Export DXF</span>
+                            </button>
+                            <button class="export-btn" id="export-svg">
+                                <i class="fas fa-draw-polygon"></i>
+                                <span>Export SVG</span>
+                            </button>
+                        </div>
+                        <p class="export-hint">Compatible with VCarve, Aspire, Mach3, GRBL, etc.</p>
+                    </div>
+
+                    <div class="panel-section">
+                        <h4 class="panel-title">
+                            <i class="fas fa-chair"></i>
+                            Select Product
+                        </h4>
+                        <div class="product-select">
+                            <select id="product-type">
+                                <option value="classic">Classic Chair</option>
+                                <option value="bench">Garden Bench</option>
+                                <option value="table">Side Table</option>
+                                <option value="rocker">Rocking Chair</option>
+                                <option value="custom">Custom (Imported)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="panel-section">
+                        <h4 class="panel-title">
+                            <i class="fas fa-palette"></i>
+                            Choose Color
+                        </h4>
+                        <div class="color-options" id="color-options">
+                            <button class="color-swatch active" data-color="#5D4E37" style="background-color: #5D4E37" title="Walnut"></button>
+                            <button class="color-swatch" data-color="#8B4513" style="background-color: #8B4513" title="Mahogany"></button>
+                            <button class="color-swatch" data-color="#D2B48C" style="background-color: #D2B48C" title="Natural"></button>
+                            <button class="color-swatch" data-color="#2F4F4F" style="background-color: #2F4F4F" title="Forest Green"></button>
+                            <button class="color-swatch" data-color="#1E3A5F" style="background-color: #1E3A5F" title="Navy Blue"></button>
+                            <button class="color-swatch" data-color="#4A4A4A" style="background-color: #4A4A4A" title="Slate Gray"></button>
+                            <button class="color-swatch" data-color="#F5F5F5" style="background-color: #F5F5F5" title="White"></button>
+                            <button class="color-swatch" data-color="#8B0000" style="background-color: #8B0000" title="Burgundy"></button>
+                        </div>
+                    </div>
+
+                    <div class="panel-section">
+                        <h4 class="panel-title">
+                            <i class="fas fa-pen-fancy"></i>
+                            Custom Engraving
+                        </h4>
+                        <div class="engraving-options">
+                            <div class="form-group">
+                                <label for="engraving-text">Text (up to 30 characters)</label>
+                                <input type="text" id="engraving-text" maxlength="30" placeholder="Enter your custom text...">
+                            </div>
+                            <div class="form-group">
+                                <label for="engraving-font">Font Style</label>
+                                <select id="engraving-font">
+                                    <option value="classic">Classic Serif</option>
+                                    <option value="modern">Modern Sans</option>
+                                    <option value="script">Elegant Script</option>
+                                    <option value="rustic">Rustic Block</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="engraving-position">Position</label>
+                                <select id="engraving-position">
+                                    <option value="backrest">Backrest (Top)</option>
+                                    <option value="armrest">Armrest</option>
+                                    <option value="seat">Seat Front</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Or Upload Your Design</label>
+                                <div class="upload-area" id="upload-area">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <span>Drop image here or click to upload</span>
+                                    <input type="file" id="design-upload" accept="image/*" hidden>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel-section">
+                        <h4 class="panel-title">
+                            <i class="fas fa-ruler"></i>
+                            Size Options
+                        </h4>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="standard">Standard</button>
+                            <button class="size-btn active" data-size="large">Large</button>
+                            <button class="size-btn" data-size="oversized">Oversized</button>
+                        </div>
+                    </div>
+
+                    <div class="customizer-summary">
+                        <div class="summary-row">
+                            <span>Base Price:</span>
+                            <span id="base-price">$349.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Engraving:</span>
+                            <span id="engraving-price">$0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Size Upgrade:</span>
+                            <span id="size-price">$50.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total:</span>
+                            <span id="total-price">$399.00</span>
+                        </div>
+                        <button class="btn btn-primary btn-full" id="add-custom-to-cart">
+                            <i class="fas fa-cart-plus"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIY Kits Section -->
+    <section class="diy-section" id="diy">
+        <div class="container">
+            <div class="diy-content">
+                <div class="diy-info">
+                    <span class="section-badge">Build Your Own</span>
+                    <h2 class="section-title">DIY Furniture Kits</h2>
+                    <p class="section-subtitle">Love the satisfaction of building something with your own hands? Our DIY kits include everything you need - pre-cut pieces, hardware, and step-by-step instructions.</p>
+                    
+                    <div class="diy-features">
+                        <div class="diy-feature">
+                            <div class="diy-feature-icon">
+                                <i class="fas fa-cut"></i>
+                            </div>
+                            <div class="diy-feature-text">
+                                <h4>Pre-Cut Pieces</h4>
+                                <p>All pieces precisely cut and ready for assembly</p>
+                            </div>
+                        </div>
+                        <div class="diy-feature">
+                            <div class="diy-feature-icon">
+                                <i class="fas fa-screwdriver"></i>
+                            </div>
+                            <div class="diy-feature-text">
+                                <h4>Hardware Included</h4>
+                                <p>Stainless steel screws and hardware pack</p>
+                            </div>
+                        </div>
+                        <div class="diy-feature">
+                            <div class="diy-feature-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <div class="diy-feature-text">
+                                <h4>Easy Instructions</h4>
+                                <p>Illustrated guide with video tutorials</p>
+                            </div>
+                        </div>
+                        <div class="diy-feature">
+                            <div class="diy-feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="diy-feature-text">
+                                <h4>Support Available</h4>
+                                <p>Call or text us anytime for help</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="diy-products">
+                    <div class="diy-card">
+                        <div class="diy-card-badge">Save 30%</div>
+                        <div class="diy-card-image">
+                            <i class="fas fa-chair"></i>
+                        </div>
+                        <h4>Classic Chair Kit</h4>
+                        <p>Build time: ~2 hours</p>
+                        <div class="diy-card-price">
+                            <span class="original">$349</span>
+                            <span class="sale">$244</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="addToCart('diy-classic', 'Classic Chair DIY Kit', 244, 1)">Add to Cart</button>
+                    </div>
+                    <div class="diy-card">
+                        <div class="diy-card-badge">Save 30%</div>
+                        <div class="diy-card-image">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                        <h4>Garden Bench Kit</h4>
+                        <p>Build time: ~3 hours</p>
+                        <div class="diy-card-price">
+                            <span class="original">$449</span>
+                            <span class="sale">$314</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="addToCart('diy-bench', 'Garden Bench DIY Kit', 314, 1)">Add to Cart</button>
+                    </div>
+                    <div class="diy-card">
+                        <div class="diy-card-badge">Save 30%</div>
+                        <div class="diy-card-image">
+                            <i class="fas fa-table"></i>
+                        </div>
+                        <h4>Side Table Kit</h4>
+                        <p>Build time: ~1 hour</p>
+                        <div class="diy-card-price">
+                            <span class="original">$179</span>
+                            <span class="sale">$125</span>
+                        </div>
+                        <button class="btn btn-outline" onclick="addToCart('diy-table', 'Side Table DIY Kit', 125, 1)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Customer Love</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The custom engraving on our patio chairs is absolutely stunning. Austin and Curt went above and beyond to make sure every detail was perfect. These chairs are the centerpiece of our patio!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <h5>Sarah M.</h5>
+                            <span>Toledo, OH</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I ordered the DIY kit and had a blast building it with my son. The instructions were clear, and the finished product looks professional. Highly recommend for anyone who loves a good project!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JK</div>
+                        <div class="author-info">
+                            <h5>James K.</h5>
+                            <span>Lima, OH</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"We bought a complete patio set with our family name engraved. After two Ohio winters, they still look brand new! The quality is unmatched. Worth every penny."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RD</div>
+                        <div class="author-info">
+                            <h5>Rebecca D.</h5>
+                            <span>Findlay, OH</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-image-main">
+                        <i class="fas fa-warehouse"></i>
+                        <span>Our Workshop</span>
+                    </div>
+                    <div class="about-image-overlay">
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <span class="section-badge">Our Story</span>
+                    <h2 class="section-title">Craftsmanship Meets Innovation</h2>
+                    <p>Poppers Inc. was born from a passion for quality craftsmanship and a love for outdoor living. Based in Ottawa, Ohio, we combine traditional woodworking values with modern CNC technology to create furniture that's both beautiful and built to last.</p>
+                    <p>Every piece we create tells a story. Whether it's a family name on an Adirondack chair, a company logo on a bench, or a meaningful quote on a garden table – we take pride in bringing your vision to life with precision and care.</p>
+                    <div class="about-values">
+                        <div class="value">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Family-owned & operated</span>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Made in USA</span>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Lifetime warranty</span>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Eco-conscious materials</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery">
+        <div class="container">
+            <div class="delivery-content">
+                <div class="delivery-info">
+                    <span class="section-badge">Delivery Options</span>
+                    <h2 class="section-title">We Deliver to Your Door</h2>
+                    <p>Located in Ottawa, Ohio, we offer convenient delivery options for the surrounding area and beyond.</p>
+                    
+                    <div class="delivery-options">
+                        <div class="delivery-option">
+                            <div class="delivery-option-header">
+                                <i class="fas fa-truck"></i>
+                                <h4>Free Local Delivery</h4>
+                            </div>
+                            <p>Free delivery within 30 miles of Ottawa, OH. We'll even set up your furniture!</p>
+                            <span class="delivery-price">FREE</span>
+                        </div>
+                        <div class="delivery-option">
+                            <div class="delivery-option-header">
+                                <i class="fas fa-shipping-fast"></i>
+                                <h4>Regional Delivery</h4>
+                            </div>
+                            <p>Delivery throughout Ohio and surrounding states. White glove service available.</p>
+                            <span class="delivery-price">From $49</span>
+                        </div>
+                        <div class="delivery-option">
+                            <div class="delivery-option-header">
+                                <i class="fas fa-store"></i>
+                                <h4>Pickup Available</h4>
+                            </div>
+                            <p>Pick up your order at our workshop and save on shipping costs.</p>
+                            <span class="delivery-price">FREE</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="delivery-map">
+                    <div class="map-placeholder" id="map">
+                        <div class="map-pin">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ottawa, OH</span>
+                        </div>
+                        <div class="map-radius"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-badge">Get in Touch</span>
+                    <h2 class="section-title">Let's Create Something Beautiful</h2>
+                    <p>Have questions about custom orders? Want to discuss a special project? We'd love to hear from you!</p>
+                    
+                    <div class="contact-methods">
+                        <a href="tel:+14195551234" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Call Us</span>
+                                <span class="contact-value">(419) 555-1234</span>
+                            </div>
+                        </a>
+                        <a href="mailto:hello@craftwoodco.com" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email Us</span>
+                                <span class="contact-value">hello@craftwoodco.com</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Visit Us</span>
+                                <span class="contact-value">123 Main St, Ottawa, OH 45875</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Hours</span>
+                                <span class="contact-value">Mon-Sat: 9AM - 6PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="custom">Custom Order</option>
+                                <option value="quote">Request a Quote</option>
+                                <option value="support">Order Support</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="cart-close" id="cart-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically inserted -->
+        </div>
+        <div class="cart-empty" id="cart-empty">
+            <i class="fas fa-shopping-bag"></i>
+            <p>Your cart is empty</p>
+            <a href="#products" class="btn btn-outline" onclick="closeCart()">Start Shopping</a>
+        </div>
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <p class="cart-note">Shipping calculated at checkout</p>
+            <button class="btn btn-primary btn-full" id="checkout-btn">
+                Proceed to Checkout
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quick-view-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modal-body">
+                <!-- Quick view content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="8" width="32" height="4" rx="1" fill="currentColor"/>
+                            <rect x="8" y="14" width="24" height="3" rx="1" fill="currentColor" opacity="0.7"/>
+                            <rect x="6" y="19" width="28" height="3" rx="1" fill="currentColor" opacity="0.85"/>
+                            <rect x="4" y="24" width="32" height="4" rx="1" fill="currentColor"/>
+                            <rect x="8" y="30" width="4" height="6" rx="1" fill="currentColor"/>
+                            <rect x="28" y="30" width="4" height="6" rx="1" fill="currentColor"/>
+                        </svg>
+                        <span>Poppers Inc.</span>
+                    </a>
+                    <p>Premium custom polywood furniture, handcrafted in Ottawa, Ohio. Built to last, designed to impress.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#customizer">3D Customizer</a></li>
+                        <li><a href="#diy">DIY Kits</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">Warranty Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for exclusive offers and new product announcements.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Poppers Inc. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Item added to cart!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/exporters/STLExporter.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
